@@ -372,8 +372,38 @@
     },
     "specification": {
       "heading": "Phase 1: Spezifikation",
-      "intro": "Beschreibe die Aufgabe, Randbedingungen und Ein-/Ausgabebeispiele.",
-      "comingSoon": "Interaktiver Spezifikationseditor — folgt in einem späteren Schritt."
+      "intro": "Beschreibe die Programmieraufgabe, bevor Code erzeugt wird. Was soll das Programm tun, welche Eingabe bekommt es, was soll es liefern, und mindestens ein konkretes Beispiel. Randbedingungen sind optional. Beim Speichern bleibt das an deinem Versuch hängen, auch nach dem Neuladen.",
+      "problemDescription": "Aufgabenbeschreibung",
+      "problemDescriptionHelp": "Was soll das Programm leisten? Formuliere die Aufgabe in eigenen Worten.",
+      "inputDescription": "Eingabebeschreibung",
+      "inputDescriptionHelp": "Welche Daten bekommt das Programm, und in welcher Form?",
+      "expectedOutput": "Erwartete Ausgabe",
+      "expectedOutputHelp": "Was soll das Programm ausgeben oder zurückgeben?",
+      "constraints": "Randbedingungen",
+      "constraintsHelp": "Optional: Grenzen, Sonderfälle oder was das Programm nicht tun muss.",
+      "optional": "optional",
+      "examples": "Beispiele",
+      "examplesHelp": "Mindestens ein Paar aus Eingabe und erwarteter Ausgabe. Weitere Beispiele kannst du ergänzen.",
+      "exampleInput": "Beispiel-Eingabe",
+      "exampleExpectedOutput": "Erwartete Ausgabe des Beispiels",
+      "addExample": "Beispiel hinzufügen",
+      "removeExample": "Beispiel entfernen",
+      "save": "Spezifikation speichern",
+      "saving": "Speichern…",
+      "saved": "Spezifikation gespeichert (Version {{version}}).",
+      "restored": "Gespeicherte Spezifikation geladen (Version {{version}}).",
+      "saveError": "Die Spezifikation konnte nicht gespeichert werden.",
+      "loadError": "Die gespeicherte Spezifikation konnte nicht geladen werden.",
+      "loading": "Spezifikation wird geladen…",
+      "continue": "Weiter",
+      "continueHint": "Speichere die Spezifikation, bevor du weitergehst.",
+      "continuePending": "Die Spezifikation ist gespeichert. Die nächste Phase folgt später.",
+      "errors": {
+        "problemDescription": "Bitte beschreibe die Aufgabe.",
+        "inputDescription": "Bitte beschreibe die Eingabe.",
+        "expectedOutput": "Bitte beschreibe die erwartete Ausgabe.",
+        "examples": "Jedes Beispiel braucht eine Eingabe und eine erwartete Ausgabe."
+      }
     }
   },
 

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import AiCodingSpecificationForm from "./AiCodingSpecificationForm.tsx";
 
 interface Props {
     onBackToParsons: () => void;
@@ -33,16 +34,7 @@ export default function AiCodingActivityPanel({ onBackToParsons }: Props) {
                     ))}
                 </ol>
 
-                <div className="border rounded p-3 bg-white">
-                    <h3 className="h6 fw-semibold mb-2">{t("aiCoding.specification.heading")}</h3>
-                    <p className="small text-muted mb-3">{t("aiCoding.specification.intro")}</p>
-                    <div className="placeholder-glow">
-                        <span className="placeholder col-12 mb-2" style={{ height: "2.5rem" }} />
-                        <span className="placeholder col-10 mb-2" style={{ height: "5rem" }} />
-                        <span className="placeholder col-8" style={{ height: "2.5rem" }} />
-                    </div>
-                    <p className="small text-muted mt-3 mb-0">{t("aiCoding.specification.comingSoon")}</p>
-                </div>
+                <AiCodingSpecificationForm />
             </div>
         </div>
     );

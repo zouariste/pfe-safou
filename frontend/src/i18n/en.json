@@ -372,8 +372,38 @@
     },
     "specification": {
       "heading": "Phase 1: Specification",
-      "intro": "Describe the problem, constraints, and input/output examples.",
-      "comingSoon": "Interactive specification editor — coming in a later step."
+      "intro": "Describe the programming problem before any code is generated. Say what the program should do, what it receives, what it should produce, and at least one concrete example. Constraints are optional. Saving keeps this with your attempt, including after a refresh.",
+      "problemDescription": "Problem description",
+      "problemDescriptionHelp": "What should the program do? Write the task in your own words.",
+      "inputDescription": "Input description",
+      "inputDescriptionHelp": "What data does the program receive, and in what form?",
+      "expectedOutput": "Expected output",
+      "expectedOutputHelp": "What should the program print or return?",
+      "constraints": "Constraints",
+      "constraintsHelp": "Optional: limits, special cases, or anything the program does not have to do.",
+      "optional": "optional",
+      "examples": "Examples",
+      "examplesHelp": "At least one pair of input and expected output. You can add further examples.",
+      "exampleInput": "Example input",
+      "exampleExpectedOutput": "Example expected output",
+      "addExample": "Add example",
+      "removeExample": "Remove example",
+      "save": "Save specification",
+      "saving": "Saving…",
+      "saved": "Specification saved (version {{version}}).",
+      "restored": "Saved specification loaded (version {{version}}).",
+      "saveError": "The specification could not be saved.",
+      "loadError": "The saved specification could not be loaded.",
+      "loading": "Loading specification…",
+      "continue": "Continue",
+      "continueHint": "Save the specification before continuing.",
+      "continuePending": "Your specification is saved. The next phase is not available yet.",
+      "errors": {
+        "problemDescription": "Describe the problem.",
+        "inputDescription": "Describe the input.",
+        "expectedOutput": "Describe the expected output.",
+        "examples": "Each example needs an input and an expected output."
+      }
     }
   },
 
